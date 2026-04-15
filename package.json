@@ -1,15 +1,22 @@
 {
-  "name": "projects",
+  "name": "sales-order-backend",
   "version": "1.0.0",
+  "description": "A simple CAP project",
+  "repository": "<Add your repository here>",
+  "license": "UNLICENSED",
+  "private": true,
   "dependencies": {
-    "@sap/cds": "^9"
+    "@sap/cds": "^9",
+    "express": "^4"
   },
   "devDependencies": {
+    "@cap-js/cds-types": "^0.8.0",
     "@cap-js/sqlite": "^2",
-    "@sap/cds-dk": "^9"
+    "@sap/cds-dk": "^9",
+    "git-commit-msg-linter": "^5.0.8"
   },
   "scripts": {
-    "start": "cds-serve"
-  },
-  "private": true
-}  //Adicionando comentário
+    "start": "cds-serve",
+    "dev": "cds watch"
+  }
+}
