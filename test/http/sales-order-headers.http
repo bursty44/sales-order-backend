@@ -1,0 +1,27 @@
+@localhost=localhost:4004/odata/v4/main
+
+GET http://{{localhost}}/SalesOrderHeaders
+Content-Type: application/json
+
+###
+
+POST http://{{localhost}}/SalesOrderHeaders
+Content-Type: application/json
+
+{
+
+}
+
+###
+
+DELETE http://{{localhost}}/SalesOrderHeaders(id=2b868aaf-d113-4f91-a801-8edae52c3f1c)
+Content-Type: application/json
+
+###
+
+PUT http://{{localhost}}/SalesOrderHeaders(id=66dd9958-326a-40b5-955a-c455ca85dc79)
+Content-Type: application/json
+
+{
+    "modifiedBy": "teste"
+}

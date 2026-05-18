@@ -18,5 +18,22 @@
   "scripts": {
     "start": "cds-serve",
     "dev": "cds watch"
+  },
+  "cds": {
+    "requires": { 
+      "[development]": {
+        "db": {
+          "kind": "sqlite",
+          "credentials": {
+            "url": ":memory:"
+          }
+        }
+      },
+      "[production]": {
+        "db": {
+          "kind": "hana"
+        }
+      }
+    }
   }
 }
